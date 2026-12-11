@@ -17,28 +17,28 @@ const ForecastCard: React.FC<ForecastCardProps> = ({
   highTemp,
 }) => {
   return (
-    <div className="p-4 rounded-xl bg-slate-50 dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 flex flex-col justify-between h-44">
+    <div className="tile flex flex-col justify-between gap-4 sm:min-h-40">
       <div>
-        <div className="flex items-start justify-between">
-          <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-            {day}
-          </span>
-          {/* Dynamic Condition Icon */}
-          <div className="text-[#0284C7] dark:text-[#00B4D8]">
-            {getWeatherIcon(weatherCode, "w-5 h-5")}
+        <div className="flex items-start justify-between gap-2">
+          <span className="tile-label pt-1">{day}</span>
+          <div className="icon-tile w-10 h-10">
+            {getWeatherIcon(weatherCode, 'w-5 h-5')}
           </div>
         </div>
-        <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-          {description}
-        </p>
+        <p className="text-sm text-slate-600 dark:text-slate-300 mt-2">{description}</p>
       </div>
 
-      {/* High/Low Temperature Footer Tag */}
-      <div className="pt-3 border-t border-slate-200/60 dark:border-slate-800/60 text-center">
-        <span className="text-xs font-medium text-slate-600 dark:text-slate-300">
-          Low {lowTemp}°C <span className="text-slate-400 mx-0.5">•</span> High {highTemp}°C
+      {/* High / Low */}
+      <p className="flex items-baseline gap-2 tabular-nums">
+        <span className="text-2xl font-semibold text-slate-900 dark:text-slate-100">
+          <span className="sr-only">High </span>
+          {highTemp}°
         </span>
-      </div>
+        <span className="text-sm text-slate-500 dark:text-slate-400">
+          <span className="sr-only">Low </span>
+          {lowTemp}°
+        </span>
+      </p>
     </div>
   );
 };

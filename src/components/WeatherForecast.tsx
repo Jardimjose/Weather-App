@@ -17,13 +17,13 @@ const WeatherForecast: React.FC<WeatherForecastProps> = ({ forecastData = [] }) 
   return (
     <section
       aria-labelledby="forecast-heading"
-      className="w-full h-full p-6 bg-white dark:bg-[#131722] border border-slate-200 dark:border-slate-800/80 rounded-2xl flex flex-col justify-between shadow-sm transition-colors duration-300"
+      className="card justify-between"
     >
       <div>
         <div className="flex items-center justify-between mb-6">
           <h2
             id="forecast-heading"
-            className="text-lg font-medium text-slate-700 dark:text-slate-300"
+            className="card-title"
           >
             Three-day forecast
           </h2>

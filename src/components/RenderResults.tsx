@@ -18,13 +18,13 @@ const RenderResults: React.FC<ResultDisplayProps> = ({
   return (
     <section
       aria-labelledby="results-heading"
-      className="w-full h-full p-6 bg-white dark:bg-[#131722] border border-slate-200 dark:border-slate-800/80 rounded-2xl flex flex-col justify-between shadow-sm transition-colors duration-300"
+      className="card justify-between"
     >
       <div>
         <div className="flex items-center justify-between mb-6">
           <h2
             id="results-heading"
-            className="text-xl font-semibold text-slate-900 dark:text-slate-100 font-serif"
+            className="card-title"
           >
             Choose a location
           </h2>

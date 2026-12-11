@@ -14,3 +14,69 @@
   --color-atmospheric-tertiary: #48CAE4;
   --color-atmospheric-neutral: #0A0F18;
 }
+
+/* Let the browser draw native controls (autofill, scrollbars) to match the theme */
+.dark {
+  color-scheme: dark;
+}
+
+/* ---------- Shared component styles ---------- */
+@layer components {
+  /* Outer panel used by every section card */
+  .card {
+    @apply w-full h-full p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col transition-colors duration-300 dark:border-slate-800/80;
+    /* Faint sky tint that fades out near the top */
+    background: linear-gradient(to bottom, var(--color-sky-50), #ffffff 10rem);
+
+    @variant dark {
+      background: linear-gradient(
+        to bottom,
+        color-mix(in oklab, var(--color-sky-950) 35%, #131722),
+        #131722 10rem
+      );
+    }
+  }
+
+  .card-title {
+    @apply text-xl font-semibold font-serif text-slate-900 dark:text-slate-100;
+  }
+
+  /* Inner tile used inside cards (stats, forecast days, location results) */
+  .tile {
+    @apply p-4 rounded-xl bg-slate-50 border border-slate-200 dark:bg-[#0A0D14] dark:border-slate-800;
+  }
+
+  .tile-label {
+    @apply flex items-center gap-1.5 text-xs font-semibold tracking-wider uppercase text-slate-500 dark:text-slate-400;
+  }
+
+  /* Tinted square that holds a weather icon */
+  .icon-tile {
+    @apply shrink-0 rounded-xl flex items-center justify-center bg-sky-100/70 ring-1 ring-sky-200/70 text-[#0284C7] dark:bg-sky-950/40 dark:ring-sky-900/60 dark:text-[#00B4D8];
+  }
+
+  .accent {
+    @apply text-[#0284C7] dark:text-[#00B4D8];
+  }
+
+  /* Text inputs */
+  .field {
+    @apply px-4 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 placeholder-slate-400 text-base sm:text-sm transition-all focus:outline-none focus:ring-2 focus:ring-sky-500 dark:bg-[#0A0D14] dark:border-slate-800 dark:text-slate-100 dark:placeholder-slate-500 dark:focus:ring-sky-400;
+  }
+
+  /* Stop browser autofill from painting the input white */
+  .field:-webkit-autofill,
+  .field:-webkit-autofill:hover,
+  .field:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px var(--color-slate-100) inset;
+    -webkit-text-fill-color: var(--color-slate-900);
+    caret-color: var(--color-slate-900);
+  }
+  .dark .field:-webkit-autofill,
+  .dark .field:-webkit-autofill:hover,
+  .dark .field:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #0a0d14 inset;
+    -webkit-text-fill-color: var(--color-slate-100);
+    caret-color: var(--color-slate-100);
+  }
+}

@@ -24,13 +24,13 @@ const SearchForm: React.FC<SearchFormProps> = ({ onSearch, statusMessage }) => {
   return (
     <section
       aria-labelledby="search-heading"
-      className="w-full h-full p-6 bg-white dark:bg-[#131722] border border-slate-200 dark:border-slate-800/80 rounded-2xl flex flex-col justify-between shadow-sm transition-colors duration-300"
+      className="card justify-between"
     >
       <div>
         {/* Section Heading */}
         <h2
           id="search-heading"
-          className="text-xl font-semibold text-slate-900 dark:text-slate-100 mb-1 font-serif"
+          className="card-title mb-1"
         >
           Search for a city
         </h2>
@@ -43,7 +43,7 @@ const SearchForm: React.FC<SearchFormProps> = ({ onSearch, statusMessage }) => {
         <form onSubmit={handleSubmit} className="flex flex-col gap-2">
           <label
             htmlFor="city-input"
-            className="text-xs font-semibold tracking-wider text-slate-500 dark:text-slate-400 uppercase"
+            className="tile-label"
           >
             City Name
           </label>
@@ -56,7 +56,8 @@ const SearchForm: React.FC<SearchFormProps> = ({ onSearch, statusMessage }) => {
               onChange={(e) => setInputCity(e.target.value)}
               placeholder="e.g. Helsingborg"
               required
-              className="flex-1 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-sky-500 dark:focus:ring-sky-400 transition-all text-base sm:text-sm"
+              autoComplete="off"
+              className="field flex-1"
             />
 
             <button

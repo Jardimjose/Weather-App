@@ -134,6 +134,7 @@ function App() {
                   weatherDescription={getWeatherDescription(
                     weatherData.weatherCode,
                   )}
+                  weatherCode={weatherData.weatherCode}
                   feelsLike={weatherData.feelsLike}
                   windSpeed={weatherData.wind}
                 />

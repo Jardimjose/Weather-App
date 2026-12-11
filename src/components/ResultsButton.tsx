@@ -23,8 +23,8 @@ const ResultButton: React.FC<ResultButtonProps> = ({
       aria-pressed={isSelected}
       className={`w-full text-left p-4 rounded-xl border transition-all duration-200 cursor-pointer flex items-center justify-between gap-3 ${
         isSelected
-          ? "border-[#0284C7] dark:border-[#00B4D8] bg-sky-50/50 dark:bg-sky-950/20 shadow-sm ring-1 ring-[#0284C7] dark:ring-[#00B4D8]"
-          : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-[#0A0D14] hover:border-slate-300 dark:hover:border-slate-700"
+          ? "border-[#0284C7] dark:border-[#00B4D8] bg-sky-50 dark:bg-sky-950/30 shadow-sm ring-1 ring-[#0284C7] dark:ring-[#00B4D8]"
+          : "border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-[#0A0D14] hover:border-sky-300 dark:hover:border-sky-800"
       }`}
     >
       <div className="min-w-0 flex-1">
