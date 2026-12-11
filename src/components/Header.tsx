@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import logoUrl from "../assets/logo.svg";
 
 const Header = () => {
   const [darkMode, setDarkMode] = useState(false);
@@ -19,8 +20,8 @@ const Header = () => {
         <div 
           className="w-8 h-8 bg-slate-900 dark:bg-white transition-colors duration-300"
           style={{
-            maskImage: `url('./src/assets/logo.svg')`,
-            WebkitMaskImage: `url('./src/assets/logo.svg')`,
+            maskImage: `url("${logoUrl}")`,
+            WebkitMaskImage: `url("${logoUrl}")`,
             maskRepeat: 'no-repeat',
             WebkitMaskRepeat: 'no-repeat',
             maskPosition: 'center',
