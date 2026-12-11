@@ -27,9 +27,9 @@ const CurrentWeather: React.FC<CurrentWeatherProps> = ({
         </h2>
 
         {/* Temperature & Weather Icon Row */}
-        <div className="flex items-center justify-between mb-8">
-          <div>
-            <div className="text-6xl sm:text-7xl font-light tracking-tight text-slate-900 dark:text-slate-100">
+        <div className="flex items-center justify-between gap-4 mb-8">
+          <div className="min-w-0">
+            <div className="text-5xl sm:text-7xl font-light tracking-tight text-slate-900 dark:text-slate-100">
               {temperature}°C
             </div>
             <p className="text-xl text-[#0284C7] dark:text-[#00B4D8] font-medium mt-2">
@@ -38,7 +38,7 @@ const CurrentWeather: React.FC<CurrentWeatherProps> = ({
           </div>
 
           {/* Weather Condition Icon Container */}
-          <div className="w-20 h-20 rounded-2xl bg-slate-100 dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 flex items-center justify-center text-[#0284C7] dark:text-[#00B4D8]">
+          <div className="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-slate-100 dark:bg-[#0A0D14] border border-slate-200 dark:border-slate-800 flex items-center justify-center text-[#0284C7] dark:text-[#00B4D8]">
             <svg
               className="w-10 h-10"
               fill="none"

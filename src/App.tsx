@@ -87,7 +87,7 @@ function App() {
 
   return (
     <>
-      <div className="min-h-screen w-full flex flex-col bg-slate-50 dark:bg-[#0F172A] text-slate-900 dark:text-slate-100 transition-colors duration-300">
+      <div className="min-h-screen w-full overflow-x-hidden flex flex-col bg-slate-50 dark:bg-[#0F172A] text-slate-900 dark:text-slate-100 transition-colors duration-300">
         <Header />
         <main className="flex-1 max-w-6xl w-full mx-auto p-6 md:p-8 pb-16 space-y-4">
           {/* Top Row: Search Form (Left) & Location Results (Right) */}
